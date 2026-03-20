@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "slug": "fuja&rizal",
+    "eventName": "Pernikahan Fuja & Rizal",
+    "date": "2026-04-04T09:00:00Z",
+    "location": "Rumah Mempelai Wanita",
+    "locationUrl": "https://maps.app.goo.gl/h2E213x1XQZ78o4z7",
+    "theme": "Elegan Modern",
+    "bahasa": "Bahasa Indonesia & Sunda",
+    "clientName": "Fuja & Rizal",
+    "ringkasan": "",
+    "keluargaInti": [
+      { "id": "1", "role": "Calon Pengantin Wanita (CPW)", "name": "FUJA NURCHALIZA", "contact": "", "image": "https://i.ibb.co.com/KxtFwd2C/1.png" },
+      { "id": "2", "role": "Calon Pengantin Pria (CPP)", "name": "MUHAMMAD RIZAL FIRDAUS", "contact": "", "image": "https://i.ibb.co.com/Y72kdDHt/2.png" },
+      { "id": "3", "role": "Ibu CPW", "name": "Acih", "contact": "", "image": "https://i.ibb.co.com/wN0SbBPP/6.png" },
+      { "id": "4", "role": "Ayah CPW", "name": "Rohmatullah", "contact": "", "image": "https://i.ibb.co.com/Tq4QfTjc/7.png" },
+      { "id": "5", "role": "Ibu CPP", "name": "Dedeh Haerani", "contact": "", "image": "https://i.ibb.co.com/wN0SbBPP/6.png" },
+      { "id": "6", "role": "Ayah CPP", "name": "Mohammad Ridwan", "contact": "", "image": "https://i.ibb.co.com/Tq4QfTjc/7.png" }
+    ],
+    "groomsmenBridesmaids": [
+      { "id": "1", "role": "Bridesmaid / Pagar Ayu", "name": "", "contact": "", "image": "https://i.ibb.co.com/84Q8dmL5/12.png" },
+      { "id": "2", "role": "Groomsman / Pagar Bagus", "name": "", "contact": "", "image": "https://i.ibb.co.com/PsVDp1bQ/13.png" }
+    ],
+    "pengisiAcara": [
+      { "id": "1", "role": "Perwakilan keluarga CPP", "name": "", "contact": "", "image": "https://imgur.com/vfgwYRQ.png" },
+      { "id": "2", "role": "Perwakilan keluarga CPW", "name": "", "contact": "", "image": "https://imgur.com/vfgwYRQ.png" },
+      { "id": "3", "role": "Pembaca Al-Qur'an", "name": "", "contact": "", "image": "https://i.ibb.co.com/twDXB7HX/9.png" },
+      { "id": "4", "role": "Saksi CPP", "name": "", "contact": "", "image": "https://i.ibb.co.com/vRTcxWm/4.png" },
+      { "id": "5", "role": "Saksi CPW", "name": "", "contact": "", "image": "https://i.ibb.co.com/vRTcxWm/4.png" },
+      { "id": "6", "role": "Petugas KUA / Amil", "name": "", "contact": "", "image": "https://i.ibb.co.com/gL4vbrr7/8.png" }
+    ],
+    "panitiaKeluarga": [
+      { "id": "7", "role": "PIC Kel. CPP", "name": "", "contact": "", "image": "https://i.ibb.co.com/vRTcxWm/4.png" },
+      { "id": "8", "role": "PIC Kel. CPW", "name": "", "contact": "", "image": "https://i.ibb.co.com/vRTcxWm/4.png" },
+      { "id": "9", "role": "PIC Mahar & Seserahan", "name": "", "image": "https://i.ibb.co.com/Pv2w9JK1/10.png" },
+      { "id": "10", "role": "PIC Konsumsi", "name": "", "image": "https://i.ibb.co.com/7t3F0K5F/11.png" },
+      { "id": "11", "role": "Pagar Ayu", "name": "", "image": "https://i.ibb.co.com/84Q8dmL5/12.png" },
+      { "id": "12", "role": "Pagar Bagus", "name": "", "image": "https://i.ibb.co.com/PsVDp1bQ/13.png" },
+      { "id": "13", "role": "FG Keluarga", "name": "", "image": "https://i.ibb.co.com/zVdW76th/14.png" },
+      { "id": "14", "role": "Pembawa Baki Bunga Melati", "name": "", "image": "https://i.ibb.co.com/bgxNgVyP/15.png" },
+      { "id": "15", "role": "Parkir & Keamanan", "name": "", "image": "https://i.ibb.co.com/JRYCt05T/16.png" }
+    ],
+    "tamuVIP": [
+      { "id": "1", "name": "", "title": "", "image": "https://i.ibb.co.com/bMPcWyZK/17.png" },
+      { "id": "2", "name": "", "title": "", "image": "https://i.ibb.co.com/bMPcWyZK/17.png" }
+    ],
+    "tamuVVIP": [
+      { "id": "1", "name": "", "title": "", "image": "https://i.ibb.co.com/svHkrtpg/18.png" }
+    ],
+    "daftarVendor": [
+      { "id": "1", "category": "MC", "name": "", "contact": "", "image": "https://i.imgur.com/XH6pWae.png" },
+      { "id": "2", "category": "WO", "name": "", "contact": "", "image": "https://i.ibb.co.com/20sy7DbG/19.png" },
+      { "id": "3", "category": "Makeup", "name": "", "contact": "", "image": "https://i.ibb.co.com/G4j8vBt0/21.png" },
+      { "id": "4", "category": "Dekorasi", "name": "", "contact": "", "image": "https://i.imgur.com/N5516aq.png" },
+      { "id": "5", "category": "Fotografi", "name": "", "contact": "", "image": "https://i.ibb.co.com/HfRJGtXL/20.png" },
+      { "id": "6", "category": "Musik", "name": "", "contact": "", "image": "https://imgur.com/UlMroWh.png" },
+      { "id": "7", "category": "Updat", "name": "", "contact": "", "image": "https://i.ibb.co.com/yn2c16yL/23.png" },
+      { "id": "8", "category": "Catering", "name": "", "contact": "", "image": "https://i.ibb.co.com/XZPSfGR1/22.png" },
+      { "id": "9", "category": "Hantaran", "name": "", "contact": "", "image": "https://i.ibb.co.com/ksG6SCgj/24.png" }
+    ],
+    "notes": "",
+    "files": []
+  }
+]

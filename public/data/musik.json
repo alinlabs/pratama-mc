@@ -1,0 +1,138 @@
+[
+  {
+    "id": "1",
+    "title": "Anugerah Terindah",
+    "artist": "Admesh",
+    "rekomendasi": ["Kirab"],
+    "versions": [
+      { "kategori": "Saxophone", "url": "https://audio.jukehost.co.uk/KXJ6bN4ePOBmsxqVmuzJ3QfmR0PelJlf.mp3" },
+      { "kategori": "Vokal", "url": "https://audio.jukehost.co.uk/3IEQQG6llxdqKeppqD7DZlC132A9zY7V.mp3" }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Al-I'tiraf",
+    "artist": "Unknown",
+    "rekomendasi": ["Pengajian"],
+    "versions": [
+      { "kategori": "Saxophone", "url": "https://audio.jukehost.co.uk/ElNe2POASeeUTGStwMG9uNVXMlivKe26.mp3" },
+      { "kategori": "Seruling", "url": "https://audio.jukehost.co.uk/xdLRVUTl4StpPSznLRjq93KWgPVYEyto.mp3" }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Al-I'tiraf Velix",
+    "artist": "Unknown",
+    "rekomendasi": ["Pengajian"],
+    "versions": [
+      { "kategori": "Saxophone", "url": "https://audio.jukehost.co.uk/e2HZSHArPdK35WC6gTCu3qQK03piuIP8.mp3" }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Sampai Jadi Debu",
+    "artist": "Banda Neira",
+    "rekomendasi": ["Mingle"],
+    "versions": [
+      { "kategori": "Piano", "url": "https://audio.jukehost.co.uk/PuJ2ShCaVz9BMkngtUy2X2ouBwGdg4fl.mp3" },
+      { "kategori": "Saxophone", "url": "https://audio.jukehost.co.uk/EwudXf1sKcOdxQQsaNnvfhMugGxeiPxF.mp3" },
+      { "kategori": "Vokal", "url": "https://audio.jukehost.co.uk/hw76qpYZfKdTPH1Ha72Cyykn1SPD44Yl.mp3" }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Beautiful In White",
+    "artist": "Westlife",
+    "rekomendasi": ["Kirab", "Mingle"],
+    "versions": [
+      { "kategori": "Piano", "url": "https://audio.jukehost.co.uk/ghfoyQUGumjlqfKcqm5yVCyRLlqmUXcE.mp3" },
+      { "kategori": "Saxophone", "url": "https://audio.jukehost.co.uk/8myDBfiX9sZjYGHp8IjDCSgzFiZiKmpI.mp3" },
+      { "kategori": "Violin", "url": "https://audio.jukehost.co.uk/QCva2KpYPyUE4kZFtCWRN2JF2WcRMsHe.mp3" },
+      { "kategori": "Vokal", "url": "https://audio.jukehost.co.uk/Qr3vSC8JFTNSy0FU5ePxiDFkvVGnLTPv.mp3" }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Blue",
+    "artist": "Yung Kai",
+    "rekomendasi": ["Mingle"],
+    "versions": [
+      { "kategori": "Violin", "url": "https://audio.jukehost.co.uk/nitzVv28xdtYpGTk1vitEItO62y9zCDa.mp3" }
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "rekomendasi": ["Kirab", "Mingle"],
+    "versions": [
+      { "kategori": "Piano", "url": "https://audio.jukehost.co.uk/AMkVrGitZ7PpZHQtDw2gooj1LPwFgZPo.mp3" },
+      { "kategori": "Saxophone", "url": "https://audio.jukehost.co.uk/esGdCwYh7iXwZrHbCEjmL5PY4VVe08sD.mp3" },
+      { "kategori": "Violin", "url": "https://audio.jukehost.co.uk/mCiiCl5916Io0iufYrof4HrgKlPfjQdj.mp3" },
+      { "kategori": "Vokal", "url": "https://audio.jukehost.co.uk/lyEliGrbIWt4iVMzPaTNQkapTK9mMBGh.mp3" }
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Nothing's Gonna Change My Love For You",
+    "artist": "George Benson",
+    "rekomendasi": ["Mingle"],
+    "versions": [
+      { "kategori": "Saxophone", "url": "https://audio.jukehost.co.uk/sZAcQQaXr0ret20OFJsjBwfP1CeMWqfv.mp3" }
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Until I Found You",
+    "artist": "Stephen Sanchez",
+    "rekomendasi": ["Mingle"],
+    "versions": [
+      { "kategori": "Violin", "url": "https://audio.jukehost.co.uk/2kvDiqVaoldNtPG1qrUE2P3yoGV9EIPH.mp3" }
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Kawih Saweran 1",
+    "artist": "Sunda",
+    "rekomendasi": ["Sunda"],
+    "versions": [
+      { "kategori": "Tunggal", "url": "https://audio.jukehost.co.uk/yNT9SLEO47fI6PbNgB4OzRwAyRwyofUx.mp3" }
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Kawih Saweran 2",
+    "artist": "Sunda",
+    "rekomendasi": ["Sunda"],
+    "versions": [
+      { "kategori": "Tunggal", "url": "https://audio.jukehost.co.uk/htm8DqAtknZFmtsCzPKCv7TyVLi899lo.mp3" }
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Sabilulungan Instrumen",
+    "artist": "Sunda",
+    "rekomendasi": ["Sunda"],
+    "versions": [
+      { "kategori": "Tunggal", "url": "https://audio.jukehost.co.uk/BF7iKNiQm12sKCoLNVrojz7QKAhs445J.mp3" }
+    ]
+  },
+  {
+    "id": "13",
+    "title": "Sancang Suling",
+    "artist": "Sunda",
+    "rekomendasi": ["Sunda"],
+    "versions": [
+      { "kategori": "Tunggal", "url": "https://audio.jukehost.co.uk/7LJzqdI6i6mCTind9RRe2o6PwMhJQ81G.mp3" }
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Ayun Ambing Instrument",
+    "artist": "Sunda",
+    "rekomendasi": ["Sunda"],
+    "versions": [
+      { "kategori": "Tunggal", "url": "https://audio.jukehost.co.uk/a4zb1q9k4C3Dd0rU8iM4tZTzVSzwqlgv" }
+    ]
+  }
+]

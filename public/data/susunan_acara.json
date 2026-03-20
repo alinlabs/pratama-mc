@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "fuja&rizal",
+    "rundown": [
+      { "id": "0", "time": "06:30", "title": "Persiapan", "description": "Persiapan acara dan panitia." },
+      { "id": "1_header", "time": "07:00", "title": "Mapag", "type": "header" },
+      { "id": "1", "time": "07:30", "title": "Prosesi Mapag Panganten", "description": "Ucapan selamat datang rombongan pria. Pembukaan prosesi adat Sunda." },
+      { "id": "7_header_1", "time": "08:00", "title": "Pembukaan", "type": "header" },
+      { "id": "2", "time": "08:00", "title": "Pembukaan & Penyambutan Tamu", "description": "Salam pembuka (Bismillah). Pengumuman (HP silent, kondusif, dokumentasi). Penyebutan tamu kehormatan.", "note": "MC standby 15 menit sebelum acara dimulai." },
+      { "id": "3", "time": "08:05", "title": "Doa Pembuka", "description": "Pembacaan Al-Fatihah bersama." },
+      { "id": "4", "time": "08:10", "title": "Sambutan Pihak Pria", "description": "Penyerahan calon mempelai pria. Penyampaian maksud & tujuan." },
+      { "id": "5", "time": "08:20", "title": "Sambutan Pihak Wanita", "description": "Penerimaan dari keluarga mempelai wanita." },
+      { "id": "6", "time": "08:25", "title": "Prosesi Simbolis Seserahan", "description": "Penjelasan makna seserahan. Penyerahan simbolis oleh ibu kedua mempelai. Sesi foto." },
+      { "id": "7_header_2", "time": "09:00", "title": "Akad", "type": "header" },
+      { "id": "7", "time": "09:00", "title": "Pemanggilan Pihak Terlibat Akad Nikah", "description": "Pengkondisian tempat & pengantin. Undangan perangkat akad (penghulu, saksi, wali, dll)." },
+      { "id": "8", "time": "09:05", "title": "Pengantaran Pengantin Wanita", "description": "Momen mempelai wanita keluar dari rumah menuju meja akad di antar oleh perwakilan keluarga." },
+      { "id": "9", "time": "09:15", "title": "Pembacaan Ayat Suci Alquran", "description": "Tilawah sebelum akad." },
+      { "id": "10", "time": "09:20", "title": "Prosesi Akad Nikah", "description": "Ijab Qabul oleh penghulu.", "note": "Siapkan meja akad, mic, dan dokumen nikah." },
+      { "id": "11", "time": "10:00", "title": "Sesi Foto Setelah Akad", "description": "Foto: Beauty shoot, Buku nikah, Cincin, Mas kawin, Keluarga inti." },
+      { "id": "12", "time": "10:10", "title": "Pemanggilan Orang tua Ke Pelaminan", "description": "Orang tua dari kedua belah pihak dipersilakan menuju pelaminan." },
+      { "id": "13", "time": "10:20", "title": "Sungkeman", "description": "Kepada orang tua & mertua. Permohonan doa & restu." },
+      { "id": "14_header", "time": "10:40", "title": "Adat Sunda", "type": "header" },
+      { "id": "14", "time": "10:40", "title": "Prosesi Adat Sunda: Huap Lingkung", "description": "Prosesi suapan sebagai simbol kasih sayang dan kerukunan." },
+      { "id": "15", "time": "10:45", "title": "Prosesi Adat Sunda: Betot Bakakak", "description": "Prosesi menarik ayam panggang sebagai simbol rejeki." },
+      { "id": "16", "time": "10:50", "title": "Prosesi Adat Sunda: Meuleum Harupat", "description": "Prosesi membakar lidi sebagai simbol mengendalikan emosi." },
+      { "id": "17", "time": "10:55", "title": "Prosesi Adat Sunda: Nincak Endog", "description": "Prosesi menginjak telur sebagai simbol keturunan." },
+      { "id": "18", "time": "11:00", "title": "Prosesi Adat Sunda: Mepeus Kendi", "description": "Prosesi memecahkan kendi sebagai simbol penyelesaian masalah rumah tangga." },
+      { "id": "19", "time": "11:05", "title": "Break & Ganti Pakaian", "description": "Istirahat dan persiapan pengantin untuk acara resepsi." },
+      { "id": "20_header", "time": "13:00", "title": "Resepsi", "type": "header" },
+      { "id": "20", "time": "13:00", "title": "Pembukaan Resepsi", "description": "Pembukaan acara resepsi oleh MC." },
+      { "id": "21", "time": "13:10", "title": "Kirab Pengantin", "description": "Penyambutan dan masuknya pengantin ke area resepsi.", "note": "Pastikan semua tamu berdiri saat pengantin masuk." },
+      { "id": "22", "time": "13:20", "title": "Wedding Dance", "description": "Tarian pertama kedua mempelai.", "note": "Lampu diredupkan, spot light ke arah pengantin." },
+      { "id": "23", "time": "13:30", "title": "Wedding Kiss", "description": "Momen romantis kedua mempelai.", "note": "Siapkan confetti." },
+      { "id": "24", "time": "13:40", "title": "Lempar Buket", "description": "Sesi lempar bunga pengantin kepada para tamu lajang." },
+      { "id": "25", "time": "13:50", "title": "Flashmob", "description": "Tarian kejutan bersama keluarga dan sahabat." }
+    ]
+  }
+]

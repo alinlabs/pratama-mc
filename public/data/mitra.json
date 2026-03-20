@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Weddingku",
+    "logo": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=200&h=200",
+    "description": "Platform pernikahan terkemuka di Indonesia yang menyediakan berbagai inspirasi dan vendor pernikahan.",
+    "contactUrl": "https://instagram.com/weddingku",
+    "contactType": "Instagram",
+    "addressText": "Jl. Letjen S. Parman, Jakarta Barat",
+    "addressUrl": "https://maps.google.com/?q=Weddingku+Jakarta"
+  },
+  {
+    "id": 2,
+    "name": "Bridestory",
+    "logo": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&q=80&w=200&h=200",
+    "description": "Direktori vendor pernikahan terbesar yang membantu calon pengantin mewujudkan pernikahan impian.",
+    "contactUrl": "https://wa.me/6281234567890",
+    "contactType": "WhatsApp",
+    "addressText": "Kebayoran Baru, Jakarta Selatan",
+    "addressUrl": "https://maps.google.com/?q=Bridestory+Jakarta"
+  },
+  {
+    "id": 3,
+    "name": "The Bride Dept",
+    "logo": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=200&h=200",
+    "description": "Media inspirasi pernikahan yang fokus pada pernikahan tradisional dan modern Indonesia.",
+    "contactUrl": "https://instagram.com/thebridedept",
+    "contactType": "Instagram",
+    "addressText": "Kemang, Jakarta Selatan",
+    "addressUrl": "https://maps.google.com/?q=The+Bride+Dept+Jakarta"
+  },
+  {
+    "id": 4,
+    "name": "Vogue Weddings",
+    "logo": "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&q=80&w=200&h=200",
+    "description": "Inspirasi pernikahan mewah dan elegan dari majalah fashion terkemuka dunia.",
+    "contactUrl": "https://instagram.com/vogueweddings",
+    "contactType": "Instagram",
+    "addressText": "Sudirman, Jakarta Pusat",
+    "addressUrl": "https://maps.google.com/?q=Vogue+Indonesia"
+  },
+  {
+    "id": 5,
+    "name": "Ritz-Carlton",
+    "logo": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=200&h=200",
+    "description": "Hotel bintang lima dengan fasilitas ballroom premium untuk acara pernikahan dan korporat eksklusif.",
+    "contactUrl": "https://wa.me/6289876543210",
+    "contactType": "WhatsApp",
+    "addressText": "Mega Kuningan, Jakarta Selatan",
+    "addressUrl": "https://maps.google.com/?q=The+Ritz-Carlton+Jakarta,+Mega+Kuningan"
+  },
+  {
+    "id": 6,
+    "name": "Kempinski",
+    "logo": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=200&h=200",
+    "description": "Hotel mewah bersejarah di jantung kota Jakarta, tempat sempurna untuk perayaan tak terlupakan.",
+    "contactUrl": "https://instagram.com/kempinskijakarta",
+    "contactType": "Instagram",
+    "addressText": "Bundaran HI, Jakarta Pusat",
+    "addressUrl": "https://maps.google.com/?q=Hotel+Indonesia+Kempinski+Jakarta"
+  }
+]
